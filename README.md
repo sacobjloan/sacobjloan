@@ -1,9 +1,9 @@
-## Howdy Howdy
+# Howdy howdy and welcome to Jacob Sloan's GitHub.
 
-My name is Jacob Sloan, not sacob jloan and I'm learning all about r and python.
+(does this work)[https://photos.fife.usercontent.google.com/pw/AP1GczNZHBBNlO-9Rdx5w72EaBZZ66Lb6jbCpOTngH5OsOm7LaqtkPNGWGicIQ=w958-h719-s-no-gm?authuser=0]
 
-**Ask me about typeracer.**
+## The outdoors are great, but coding is too right?? 
 
-[![no internet?]([https://www.pokemon.com/static-assets/content-assets/cms2/img/watch-pokemon-tv/seasons/season16/season16_ep42_ss04.jpg](https://upload.wikimedia.org/wikipedia/commons/f/f9/Kanzi_in_the_indoor_test_apparatus.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original))]
+I've spent the last six years working in the habitat conservation/restoration realm and am now expanding my skills in environmental data science at the Bren School at UCSB. My interests lie in optimizing land stewardship practices using statistics, R, a little bit of Python, and the nature loving community of the world. I've always enjoyed playing on computers and climbing trees, now it's time to combine both skills.
 
-[![no internet?](https://upload.wikimedia.org/wikipedia/commons/f/f9/Kanzi_in_the_indoor_test_apparatus.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)]
+When I'm not thinking about plants or typing, I'm often found thinking about animals or movies.
