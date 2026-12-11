@@ -1,6 +1,6 @@
 # Howdy howdy and welcome to Jacob Sloan's GitHub.
 
-(does this work)[https://photos.fife.usercontent.google.com/pw/AP1GczNZHBBNlO-9Rdx5w72EaBZZ66Lb6jbCpOTngH5OsOm7LaqtkPNGWGicIQ=w958-h719-s-no-gm?authuser=0]
+![does this work](https://photos.fife.usercontent.google.com/pw/AP1GczNZHBBNlO-9Rdx5w72EaBZZ66Lb6jbCpOTngH5OsOm7LaqtkPNGWGicIQ=w958-h719-s-no-gm?authuser=0)
 
 ## The outdoors are great, but coding is too right?? 
 
